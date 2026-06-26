@@ -1,0 +1,142 @@
+[
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine learning (ML) is a subset of artificial intelligence where systems learn patterns from data and improve their performance on tasks without being explicitly programmed for each one. Instead of hard-coded rules, an ML model finds statistical patterns in training data and applies them to new, unseen inputs."
+  },
+  {
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "answer": "In supervised learning, the model trains on labelled data — each input has a known correct output (e.g. image classification, spam detection). In unsupervised learning, the model finds hidden structure in unlabelled data on its own (e.g. clustering customers by behaviour, dimensionality reduction). A third type, semi-supervised learning, combines both by using a small amount of labelled data alongside a large amount of unlabelled data."
+  },
+  {
+    "question": "What is deep learning?",
+    "answer": "Deep learning is a branch of machine learning that uses artificial neural networks with many layers (hence 'deep') to automatically learn hierarchical representations from raw data. It has driven breakthroughs in image recognition, speech recognition, natural language processing, and game playing. Popular deep learning frameworks include TensorFlow and PyTorch."
+  },
+  {
+    "question": "What is a neural network?",
+    "answer": "An artificial neural network (ANN) is a computational model loosely inspired by the human brain. It consists of layers of interconnected nodes (neurons): an input layer, one or more hidden layers, and an output layer. Each connection has a learnable weight, and training adjusts these weights using backpropagation and gradient descent to minimise a loss function."
+  },
+  {
+    "question": "What is overfitting and how do you prevent it?",
+    "answer": "Overfitting occurs when a model learns the training data too well — including noise — and fails to generalise to new data. Prevention techniques include: (1) collecting more training data, (2) dropout regularisation in neural networks, (3) L1/L2 weight regularisation, (4) early stopping during training, (5) cross-validation, and (6) reducing model complexity."
+  },
+  {
+    "question": "What is the difference between a parameter and a hyperparameter?",
+    "answer": "Parameters are internal variables learned by the model during training (e.g. weights and biases in a neural network). Hyperparameters are configuration settings set before training begins that control the learning process itself (e.g. learning rate, batch size, number of layers, dropout rate). Hyperparameters are typically tuned using techniques like grid search, random search, or Bayesian optimisation."
+  },
+  {
+    "question": "What is gradient descent?",
+    "answer": "Gradient descent is an optimisation algorithm used to minimise a model's loss function. It iteratively adjusts the model's parameters in the direction opposite to the gradient (slope) of the loss. Variants include Batch Gradient Descent (uses all data per update), Stochastic Gradient Descent or SGD (uses one sample), and Mini-batch Gradient Descent (uses a small batch — the most common in practice)."
+  },
+  {
+    "question": "What is backpropagation?",
+    "answer": "Backpropagation is the algorithm used to train neural networks. After a forward pass computes the loss, backpropagation calculates the gradient of the loss with respect to each weight by applying the chain rule of calculus layer by layer, from output back to input. These gradients are then used by an optimiser (like Adam or SGD) to update the weights."
+  },
+  {
+    "question": "What is transfer learning?",
+    "answer": "Transfer learning is a technique where a model trained on one task is reused as the starting point for a model on a different but related task. For example, a ResNet trained on ImageNet can be fine-tuned for medical image classification. It dramatically reduces the data and compute needed, and is widely used in computer vision and NLP (e.g. fine-tuning BERT for sentiment analysis)."
+  },
+  {
+    "question": "What is natural language processing?",
+    "answer": "Natural Language Processing (NLP) is the field of AI concerned with enabling computers to understand, interpret, and generate human language. Key tasks include sentiment analysis, machine translation, named entity recognition, question answering, text summarisation, and chatbot development. Modern NLP is dominated by transformer-based models like BERT, GPT, and T5."
+  },
+  {
+    "question": "What is a transformer model?",
+    "answer": "The Transformer is a neural network architecture introduced in the 2017 paper 'Attention Is All You Need'. It relies on a self-attention mechanism that allows the model to weigh the relevance of all tokens in a sequence when processing each token. Transformers power most modern NLP models (BERT, GPT-4, T5) and have also been applied to vision (ViT) and audio."
+  },
+  {
+    "question": "What is BERT?",
+    "answer": "BERT (Bidirectional Encoder Representations from Transformers) is a pre-trained NLP model from Google (2018). Unlike earlier models that read text left-to-right or right-to-left, BERT reads the entire sequence bidirectionally using the Transformer encoder. It is pre-trained on masked language modelling and next sentence prediction, then fine-tuned for downstream tasks like classification, NER, and QA."
+  },
+  {
+    "question": "What is GPT?",
+    "answer": "GPT (Generative Pre-trained Transformer) is a family of large language models developed by OpenAI. GPT models use only the Transformer decoder and are trained to predict the next token in a sequence (causal language modelling). GPT-4 is one of the most capable LLMs, excelling at text generation, coding, reasoning, and conversation. They are the backbone of ChatGPT."
+  },
+  {
+    "question": "What is computer vision?",
+    "answer": "Computer vision is the field of AI that enables machines to interpret and understand visual information — images and videos. Core tasks include image classification, object detection, image segmentation, pose estimation, and optical character recognition (OCR). Convolutional Neural Networks (CNNs) and, more recently, Vision Transformers (ViT) are the dominant architectures."
+  },
+  {
+    "question": "What is a convolutional neural network?",
+    "answer": "A Convolutional Neural Network (CNN) is a deep learning architecture designed for processing grid-like data such as images. It uses convolutional layers that apply learnable filters to detect local features (edges, textures, shapes), followed by pooling layers to reduce spatial dimensions, and fully connected layers for classification. Famous CNNs include LeNet, AlexNet, VGG, ResNet, and EfficientNet."
+  },
+  {
+    "question": "What is an LSTM?",
+    "answer": "Long Short-Term Memory (LSTM) is a type of Recurrent Neural Network (RNN) designed to learn long-range dependencies in sequential data. Unlike vanilla RNNs, LSTMs have gating mechanisms (input gate, forget gate, output gate) that control what information is stored, forgotten, or passed forward. They are used in time series forecasting, speech recognition, and text generation."
+  },
+  {
+    "question": "What is reinforcement learning?",
+    "answer": "Reinforcement learning (RL) is a type of machine learning where an agent learns to take actions in an environment to maximise a cumulative reward signal. The agent explores the environment, receives feedback (rewards or penalties), and updates its policy. RL powers breakthroughs like AlphaGo, game-playing agents, and robotics control. Key algorithms include Q-Learning, PPO, and A3C."
+  },
+  {
+    "question": "What is TF-IDF?",
+    "answer": "TF-IDF (Term Frequency–Inverse Document Frequency) is a numerical statistic used to reflect how important a word is to a document in a collection. TF measures how often a term appears in a document; IDF penalises terms that appear across many documents (common words like 'the'). The product TF × IDF gives higher scores to terms that are frequent in a document but rare overall — useful for text search and feature extraction."
+  },
+  {
+    "question": "What is cosine similarity?",
+    "answer": "Cosine similarity measures the cosine of the angle between two non-zero vectors. A value of 1 means the vectors point in the same direction (identical), 0 means they are orthogonal (no similarity), and -1 means opposite directions. In NLP, documents or sentences are represented as TF-IDF or embedding vectors, and cosine similarity is used to find the most similar texts — as in this chatbot."
+  },
+  {
+    "question": "What is scikit-learn?",
+    "answer": "Scikit-learn (sklearn) is the most widely used Python library for classical machine learning. It provides consistent APIs for classification, regression, clustering, dimensionality reduction, model selection, and preprocessing. It integrates well with NumPy and pandas. Key classes include LinearRegression, RandomForestClassifier, SVC, KMeans, TfidfVectorizer, and Pipeline."
+  },
+  {
+    "question": "What is TensorFlow?",
+    "answer": "TensorFlow is an open-source deep learning framework developed by Google Brain. It supports building and training neural networks at scale, with deployment options for cloud, mobile, and edge devices (TensorFlow Lite, TensorFlow.js). The high-level Keras API is now TensorFlow's official front end, making model building much more straightforward."
+  },
+  {
+    "question": "What is PyTorch?",
+    "answer": "PyTorch is an open-source deep learning framework developed by Meta AI. It is known for its dynamic computation graph (define-by-run), making debugging and experimentation intuitive. PyTorch is widely preferred in research and academia. It powers the Hugging Face ecosystem. Key features include autograd for automatic differentiation, torchvision for CV, and torchaudio for speech."
+  },
+  {
+    "question": "What is the difference between TensorFlow and PyTorch?",
+    "answer": "Both are leading deep learning frameworks. PyTorch uses dynamic graphs (eager execution by default), making it more Pythonic and easier to debug — preferred in research. TensorFlow uses static graphs by default (with tf.function), which can be more production-friendly. TensorFlow has stronger deployment tooling (TFLite, TF Serving, TFX). PyTorch is dominant in academic papers; TensorFlow in industry production systems."
+  },
+  {
+    "question": "What is a random forest?",
+    "answer": "A Random Forest is an ensemble learning method that builds many decision trees on random subsets of the training data (bagging) and random subsets of features, then aggregates their predictions (majority vote for classification, average for regression). It is robust to overfitting, handles high-dimensional data well, and provides feature importance scores. It is available in scikit-learn as RandomForestClassifier and RandomForestRegressor."
+  },
+  {
+    "question": "What is a support vector machine?",
+    "answer": "A Support Vector Machine (SVM) is a supervised learning algorithm that finds the optimal hyperplane that maximises the margin between classes. For non-linearly separable data, the kernel trick (RBF, polynomial) implicitly maps inputs to higher-dimensional spaces where a linear separator exists. SVMs work well with small to medium datasets and high-dimensional feature spaces. Available in scikit-learn as SVC."
+  },
+  {
+    "question": "What is the bias-variance tradeoff?",
+    "answer": "The bias-variance tradeoff describes the tension between two sources of prediction error. Bias is the error from overly simple models that underfit the data (e.g. linear model for a non-linear problem). Variance is the error from overly complex models that overfit and are sensitive to small changes in training data. The goal is to find the right model complexity that minimises total error (bias² + variance + irreducible noise)."
+  },
+  {
+    "question": "What is k-fold cross-validation?",
+    "answer": "K-fold cross-validation is a model evaluation technique that splits the dataset into k equal folds. The model trains on k-1 folds and validates on the remaining fold, repeating this k times with each fold serving as the validation set once. The final performance is the average across all k runs. It gives a more reliable estimate of generalisation performance than a single train/test split."
+  },
+  {
+    "question": "What is a generative adversarial network?",
+    "answer": "A Generative Adversarial Network (GAN) consists of two neural networks trained together in opposition: a Generator that produces synthetic data, and a Discriminator that tries to distinguish real data from generated data. As training progresses, the generator improves until its outputs are indistinguishable from real data. GANs are used for image synthesis, data augmentation, deepfakes, and style transfer."
+  },
+  {
+    "question": "What is an autoencoder?",
+    "answer": "An autoencoder is a neural network trained to compress input data into a lower-dimensional latent representation (encoding) and then reconstruct the original input from it (decoding). The bottleneck forces the model to learn the most important features. Autoencoders are used for dimensionality reduction, anomaly detection, denoising, and as building blocks for generative models (VAEs)."
+  },
+  {
+    "question": "How do I start a career in AI and machine learning?",
+    "answer": "A strong AI/ML career path typically involves: (1) Build Python proficiency and learn NumPy, pandas, matplotlib. (2) Study ML fundamentals — Andrew Ng's Coursera courses and the book 'Hands-On ML with Scikit-Learn and TensorFlow' are excellent starting points. (3) Learn a deep learning framework (PyTorch or TensorFlow/Keras). (4) Work on real projects and publish them on GitHub. (5) Read papers on arXiv and follow ML communities. (6) Consider specialising in NLP, CV, or RL based on your interests."
+  },
+  {
+    "question": "What Python libraries should I learn for data science?",
+    "answer": "The core data science Python stack includes: NumPy (numerical computing), pandas (data manipulation), matplotlib and seaborn (visualisation), scikit-learn (classical ML), and Jupyter Notebooks (interactive development). For deep learning, add PyTorch or TensorFlow/Keras. For NLP, add NLTK, spaCy, or Hugging Face Transformers. For data engineering, look at PySpark and Dask."
+  },
+  {
+    "question": "What is the attention mechanism in deep learning?",
+    "answer": "Attention allows a model to focus on the most relevant parts of an input when producing an output, rather than treating all parts equally. In the context of Transformers, self-attention computes a weighted sum of value vectors, where weights are determined by the similarity (dot product) between query and key vectors. Multi-head attention applies several attention operations in parallel, capturing different relationships."
+  },
+  {
+    "question": "What is batch normalisation?",
+    "answer": "Batch normalisation (BatchNorm) is a technique that normalises the activations of each layer across the mini-batch to have zero mean and unit variance, then scales and shifts with learnable parameters. It speeds up training, allows higher learning rates, reduces sensitivity to weight initialisation, and has a mild regularising effect. It is used extensively in CNNs and other deep networks."
+  },
+  {
+    "question": "What is dropout in neural networks?",
+    "answer": "Dropout is a regularisation technique where, during each training step, a random fraction of neurons are temporarily 'dropped out' (set to zero). This prevents co-adaptation of neurons and forces the network to learn redundant representations, reducing overfitting. At inference time, all neurons are active but weights are scaled by the dropout rate. It was introduced by Srivastava et al. (2014)."
+  },
+  {
+    "question": "What is the difference between classification and regression?",
+    "answer": "Classification predicts a discrete category label (e.g. spam or not spam, dog or cat). Regression predicts a continuous numerical value (e.g. house price, tomorrow's temperature). Some algorithms are designed for one type (logistic regression for classification, linear regression for regression), while others like decision trees, SVMs, and neural networks can handle both."
+  }
+]
